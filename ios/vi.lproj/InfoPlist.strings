@@ -1,0 +1,32 @@
+/* 
+  InfoPlist.strings
+  Runner
+
+  Created by Tht on 1/20/24.
+  
+*/
+/*
+  InfoPlist.strings
+  Runner
+
+  Created by sang on 20/1/24.
+  
+*/
+
+"CFBundleGetInfoString" = "Grozziie là người bạn đồng hành in nhãn Bluetooth tối ưu Dễ dàng in bất kỳ nhãn và tài liệu nào khi đang di chuyển!";
+
+"NSLocationWhenInUseUsageDescription" = "Quyền vị trí này cho phép bạn xem thiết bị bluetooth trong phạm vi vị trí của bạn. Sử dụng quyền truy cập vị trí, ứng dụng của chúng tôi có thể đồng bộ hóa tất cả các thiết bị bluetooth và khiến khu vực hiện tại của bạn khớp với ngôn ngữ, đơn vị tiền tệ hiện tại của bạn với các sản phẩm của chúng tôi.";
+
+"NSBluetoothPeripheralUsageDescription" = "Việc cấp quyền truy cập Bluetooth cho phép ứng dụng của chúng tôi đồng bộ hóa với tất cả các thiết bị Bluetooth gần đó. Quyền này rất cần thiết để in nhãn, tệp PDF và hình ảnh trên máy in Bluetooth. Nếu không có quyền truy cập này, ứng dụng của chúng tôi sẽ không phát hiện bất kỳ thiết bị Bluetooth nào, ngăn cản chức năng in.";
+
+"NSCalendarsUsageDescription" = "Quyền lịch này cho phép lấy ngày giờ hiện tại và có thể lấy bất kỳ ngày giờ nào. Chủ yếu nó cũng được sử dụng trong mẫu tạo nhãn của chúng tôi.";
+
+"NSCameraUsageDescription" = "Quyền sử dụng máy ảnh này cho phép bạn chụp ảnh từ máy ảnh của mình để hiển thị hình ảnh trong mẫu in nhãn.";
+
+"NSFileProviderPresenceUsageDescription" = "Quyền Tệp này cho phép thực hiện lấy Tệp. Quyền truy cập tệp, nó cung cấp cho bạn toàn quyền truy cập để lấy PDF, hình ảnh từ bộ nhớ trong của bạn. Và bạn có thể in tệp PDF và hình ảnh của mình từ ứng dụng của chúng tôi và có thể hiển thị hình ảnh trong mẫu tạo nhãn";
+
+"NSPhotoLibraryAddUsageDescription" = "Quyền lực này cho phép bạn lưu ảnh từ ứng dụng của chúng tôi và cũng muốn tải xuống.";
+"NSPhotoLibraryUsageDescription" = "Quyền Ảnh này cho phép bạn chụp ảnh từ thư viện. Bức ảnh này có thể sử dụng làm hình đại diện hoặc in ra sử dụng ứng dụng của chúng tôi hoặc hiển thị trong mẫu tạo nhãn.";
+"UIStatusBarStyle" = "Nó được sử dụng cho kiểu thanh trạng thái.";
+
+"NSBluetoothAlwaysUsageDescription" = "Để kích hoạt tính năng in ảnh, PDF và nhãn trong các trạng thái khác nhau, ứng dụng của chúng tôi cần truy cập Bluetooth. Điều này cho phép chúng tôi phát hiện và kết nối với các thiết bị gần đây, đảm bảo trải nghiệm in ấn mượt mà và hiệu quả.";
