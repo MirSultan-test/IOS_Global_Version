@@ -1,0 +1,31 @@
+/*
+  InfoPlist.strings
+  Runner
+
+  Created by sang on 20/1/24.
+  
+*/
+
+
+"CFBundleGetInfoString" = "Grozziie is  Ultimate Bluetooth Label Printing Companion  Effortlessly Print Any Labels and Documents on the Go!";
+
+
+"NSLocationWhenInUseUsageDescription" = "This  location permission allows you to view bluetooth device in  range of your location. Using  location access our apps can sync all bluetooth devices and get your current region to match your current language, currency with our products.";
+
+
+"NSBluetoothPeripheralUsageDescription" = "Granting Bluetooth access enables our app to sync with all nearby Bluetooth devices. This permission is essential for printing labels, PDFs, and images on Bluetooth printers. Without this access, our app won't detect any Bluetooth devices, preventing printing functionality.";
+
+"NSCalendarsUsageDescription" = "This  calender permission allows to take current date and time and can take any date and time. Mainly it is used in our label creating template also.";
+
+"NSCameraUsageDescription" = "This  camera permission  allows you to take photo from your camera to show image in label printing template.";
+
+"NSFileProviderPresenceUsageDescription" = "This  File permission allows make to take   File. File taking permission access it give you full access to take PDF, image from your internal storage. And  you can print your PDF and image from our apps and can show image in label creating template.";
+
+"NSPhotoLibraryAddUsageDescription" = "This permission allows you to save photo from our apps also want to download";
+
+"NSPhotoLibraryUsageDescription" = "This  Photo permission  allows you to take photo from gallery. This photo you can use  as a profile image or can print using our apps or  show in label creating template.";
+"UIStatusBarStyle" = "It is used for status bar style.";
+
+
+"NSBluetoothAlwaysUsageDescription" = "To enable image, PDF, and label printing features in different states, our app requires Bluetooth access. This allows us to discover and connect to nearby devices, ensuring a seamless and efficient printing experience.";
+

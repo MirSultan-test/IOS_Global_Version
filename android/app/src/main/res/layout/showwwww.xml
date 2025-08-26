@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <LinearLayout
+
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <RelativeLayout
+            android:background="@drawable/wifibordar"
+
+            android:layout_width="0dp"
+            android:layout_marginBottom="10dp"
+            android:layout_height="100dp"
+            android:layout_marginLeft="5dp"
+            android:layout_marginRight="5dp"
+            android:layout_weight="1"
+            android:clickable="true"
+            android:foreground="?attr/selectableItemBackground"
+           >
+
+            <RelativeLayout
+                android:id="@+id/relagoo"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    >
+                    <ImageView
+                        android:layout_width="40dp"
+                        android:layout_centerVertical="true"
+                        android:layout_height="40dp"
+                        android:layout_alignParentLeft="true"
+
+                        android:layout_marginLeft="15dp"
+                        android:src="@drawable/dottt"
+
+                        android:onClick="dialougeccc"
+
+                        ></ImageView>
+                    <Button
+                        android:id="@+id/carditem"
+                        android:layout_marginRight="15dp"
+                        android:background="@drawable/connectbutton"
+                        android:layout_centerVertical="true"
+                        android:layout_alignParentRight="true"
+                        android:layout_width="105dp"
+                        android:layout_height="35dp"
+                        android:text="Connect"
+                        android:textAllCaps="false"
+                        android:textSize="12dp"
+                        android:textColor="#004368"
+                        ></Button>
+                    <Button
+                        android:visibility="invisible"
+                        android:id="@+id/burron2"
+                        android:layout_marginRight="15dp"
+                        android:background="@drawable/buttongrozziie"
+                        android:layout_centerVertical="true"
+                        android:layout_alignParentRight="true"
+                        android:layout_width="105dp"
+                        android:layout_height="35dp"
+                        android:text="Connect"
+                        android:textAllCaps="false"
+                        android:textSize="12dp"
+                        android:textColor="#fff"
+                        ></Button>
+                    <LinearLayout
+                        android:layout_marginRight="140dp"
+                        android:layout_marginTop="30dp"
+                        android:layout_marginLeft="56dp"
+                        android:orientation="vertical"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        >
+                        <TextView
+
+                            android:layout_width="wrap_content"
+
+                            android:layout_height="wrap_content"
+                            android:layout_centerHorizontal="false"
+                            android:layout_centerVertical="true"
+                            android:layout_marginLeft="10dp"
+                            android:text="Printer"
+                            android:textAllCaps="false"
+                            android:textAlignment="viewStart"
+                            android:textStyle="bold"
+                            android:id="@+id/listedd"
+                            android:textColor="@color/black"
+
+                            android:textSize="12dp"></TextView>
+                        <TextView
+                            android:layout_width="wrap_content"
+
+                            android:layout_height="wrap_content"
+                            android:layout_centerHorizontal="false"
+                            android:layout_centerVertical="true"
+                            android:layout_marginLeft="10dp"
+                            android:fontFamily="sans-serif"
+                            android:text="Printer"
+                            android:textAllCaps="false"
+                            android:textAlignment="viewStart"
+                            android:textStyle="normal"
+                            android:id="@+id/macc"
+                            android:textColor="@color/black"
+
+                            android:textSize="10dp"></TextView>
+                    </LinearLayout>
+                </RelativeLayout>
+            </RelativeLayout>
+        </RelativeLayout>
+
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

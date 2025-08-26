@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="200dp"
+    xmlns:custom="http://schemas.android.com/tools"
+    android:layout_weight="1"
+    app:cardBackgroundColor="#fff"
+    android:layout_marginBottom="20dp"
+    app:cardUseCompatPadding="true"
+    app:cardElevation="4dp"
+
+    app:cardCornerRadius="10dp"
+    android:layout_marginLeft="0dp"
+    android:clickable="true"
+    android:foreground="?attr/selectableItemBackground"
+
+    android:layout_height="200dp">
+
+
+  <LinearLayout
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:orientation="vertical"
+      >
+      <TextView
+          android:layout_marginTop="20dp"
+          android:layout_below="@id/deviceanimation"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:layout_alignParentLeft="true"
+          android:layout_centerInParent="false"
+
+          android:layout_marginRight="10dp"
+          android:layout_marginLeft="10dp"
+          android:textSize="12dp"
+          android:maxLines="2"
+          android:textAlignment="center"
+          android:textColor="@color/black"
+
+          android:text="Printing"
+          android:id="@+id/web_print_dilouge"
+          android:gravity="center_horizontal" />
+      <RelativeLayout
+          android:layout_width="match_parent"
+          android:layout_height="match_parent">
+
+
+          <com.app.adprogressbarlib.AdCircleProgress
+              android:id="@+id/pgb_progress4"
+              android:layout_width="100dp"
+              android:layout_marginTop="10dp"
+              android:layout_height="100dp"
+              android:layout_centerHorizontal="true"
+              android:layout_centerInParent="false"
+
+              app:adpgb_background_color="@android:color/background_light"
+              android:backgroundTintMode="add"
+              app:adpgb_finished_color="@android:color/white"
+              app:adpgb_unfinished_color="#004368"
+              custom:adpgb_finished_stroke_width="10dp"
+              app:adpgb_text_size="12dp"
+              custom:adpgb_show_text="true"
+              app:adpgb_text_color="#fff"
+              custom:adpgb_unfinished_stroke_width="5dp" />
+
+
+
+      </RelativeLayout>
+      <TextView
+          android:layout_marginBottom="7dp"
+          android:layout_marginTop="0dp"
+          android:layout_below="@id/web_print"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:layout_alignParentLeft="true"
+          android:layout_centerInParent="false"
+
+          android:layout_marginRight="10dp"
+          android:layout_marginLeft="10dp"
+          android:maxLines="2"
+          android:textSize="8dp"
+          android:inputType="textImeMultiLine"
+          android:textAlignment="center"
+          android:textColor="#808080"
+
+          android:text="Please wait for print."
+          android:id="@+id/web_printDetails"
+          android:gravity="center_horizontal" />
+
+  </LinearLayout>
+
+
+
+
+
+</androidx.cardview.widget.CardView>

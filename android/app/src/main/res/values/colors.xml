@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <color name="dialougecolorForPaperDonotHave">#69081B</color>
+    ///colorlight
+    <color name="colorAccent">#004368</color>
+
+    <color name="errorColor">#B71C1C</color>
+    <color name="infoColor">#0F4C81</color>
+    <color name="successColor">#4CAF50</color>
+
+<color name="black">#000</color>
+    <color name="white">#fff</color>
+    <!--ImageChooser and Cropper Activity-->
+    <color name="pickerview_timebtn_nor">#057dff</color>
+    <color name="pickerview_timebtn_pre">#c2daf5</color>
+    <color name="pickerview_bg_topbar">#f5f5f5</color>
+    <color name="pickerview_topbar_title">#000000</color>
+    <color name="pickerview_wheelview_textcolor_out">#a8a8a8</color>
+    <color name="pickerview_wheelview_textcolor_center">#2a2a2a</color>
+    <color name="pickerview_wheelview_textcolor_divider">#d5d5d5</color>
+    <color name="bgColor_overlay">#60000000</color>
+    <color name="colorPrimary">#6200EE</color>
+    <color name="colorPrimaryDark">#3700B3</color>
+    <color name="bacgroundColor">#65abff</color>
+    <color name="seekbarbackColor">#ebebeb</color>
+    <color name="seekbarmoveColor">#fbb80e</color>
+
+
+    <color name="huise">#999999</color>
+    <color name="hintclolr">#bbbbbb</color>
+    <color name="colorHuise">#FFDF9CB8</color>
+    <color name="colorBlack">#FF0E0F13</color>
+    <color name="light_blue">#2884F5</color>
+    <color name="pdfmain_background">#eeeeee</color>
+</resources>

@@ -1,0 +1,162 @@
+import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
+import 'package:com.grozziie.printer/features/base_section/provider/base_provider.dart';
+import 'package:com.grozziie.printer/features/bottom_nav_bar/provider/bottom_nav_provider.dart';
+import 'package:com.grozziie.printer/features/chat_final/provider/chat_provider.dart';
+import 'package:com.grozziie.printer/features/videos/provider/video_provider.dart';
+import 'package:com.grozziie.printer/common_function/style/slider/provider/slider_provider.dart';
+import 'package:com.grozziie.printer/data_layer/server/repository/product/product_repository.dart';
+import 'package:com.grozziie.printer/features/authentication/splash/provider/splash_provider.dart';
+import 'package:com.grozziie.printer/features/label_print/created_label/provider/widgets_provider/barcode_provider.dart';
+import 'package:com.grozziie.printer/features/label_print/created_label/provider/common_provider.dart';
+import 'package:com.grozziie.printer/features/label_print/created_label/provider/widgets_provider/emoji_provider.dart';
+import 'package:com.grozziie.printer/features/label_print/created_label/provider/widgets_provider/image_take_provider.dart';
+import 'package:com.grozziie.printer/features/label_print/created_label/provider/widgets_provider/line_provider.dart';
+import 'package:com.grozziie.printer/features/label_print/created_label/provider/widgets_provider/qrcode_provider.dart';
+import 'package:com.grozziie.printer/features/label_print/created_label/provider/widgets_provider/scan_provider.dart';
+import 'package:com.grozziie.printer/features/label_print/created_label/provider/widgets_provider/shape_provider.dart';
+import 'package:com.grozziie.printer/features/label_print/created_label/provider/widgets_provider/table_provider.dart';
+import 'package:com.grozziie.printer/features/label_print/created_label/provider/widgets_provider/text_provider.dart';
+import 'package:com.grozziie.printer/features/label_print/created_label/provider/widgets_provider/time_provider.dart';
+import 'package:com.grozziie.printer/features/label_print/label_dashboard/provider/label_dashboard_provider.dart';
+import 'package:com.grozziie.printer/features/label_print/paper_size/provider/label_paper_size_provider.dart';
+import 'package:com.grozziie.printer/features/label_print/server_label_model/provider/server_label_model_provider.dart';
+import 'package:com.grozziie.printer/features/profile/provider/profile_provider.dart';
+import 'package:com.grozziie.printer/route/route_name.dart';
+import 'package:com.grozziie.printer/utility/global_context.dart';
+import 'package:com.grozziie.printer/utility/internet_manager/network_manager.dart';
+import 'package:com.grozziie.printer/utility/theme/theme.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:com.grozziie.printer/route/app_route.dart';
+import 'package:com.grozziie.printer/shop/provider/cart_provider.dart';
+import 'package:com.grozziie.printer/shop/provider/product_provider.dart';
+import 'package:provider/provider.dart';
+import 'package:flutter_localizations/flutter_localizations.dart';
+import 'package:flutter_gen/gen_l10n/app_localizations.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+import 'common_function/function/font_load.dart';
+import 'features/document_print/provider/dot_document_provider.dart';
+import 'features/document_print/provider/dot_image_provider.dart';
+import 'features/document_print/provider/thermal_document_provider.dart';
+import 'features/document_print/provider/thermal_image_provider.dart';
+import 'features/label_print/created_label/provider/widgets_provider/background_images_provider.dart';
+import 'features/label_print/created_label/provider/dashboard_provider.dart';
+import 'features/label_print/created_label/provider/widgets_provider/data_save_provider.dart';
+import 'features/label_print/created_label/provider/widgets_provider/local_background_provider.dart';
+import 'features/label_print/created_label/provider/widgets_provider/serial_number_provider.dart';
+import 'features/label_print/paper_size/provider/dot_label_paper_size_provider.dart';
+import 'features/profile/provider/user_provider.dart';
+import 'language_provider/language_provider.dart';
+
+void main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  InternetManager.instance.initialize();
+  await ScreenUtil.ensureScreenSize();
+  await loadFontList();
+
+  final prefs = await SharedPreferences.getInstance();
+  final String language = prefs.getString('language_code') ?? 'en-US';
+  List<String> parts = language.split('-');
+  final languageCode = parts[0];
+
+  /// background call data
+  printModels = await fetchModelInfo();
+  dotPrintModels = await getDotHeightModel();
+
+  SystemChrome.setPreferredOrientations([DeviceOrientation.portraitUp]);
+
+  runApp(MultiProvider(
+    providers: [
+      ChangeNotifierProvider(create: (_) => LanguageProvider()),
+      ChangeNotifierProvider(create: (_) => SplashProvider()),
+      ChangeNotifierProvider(create: (_) => SliderProvider()),
+      ChangeNotifierProvider(create: (_) => BottomNavProvider()),
+      ChangeNotifierProvider(create: (_) => ProductRepository()),
+      ChangeNotifierProvider(create: (_) => BaseProvider()),
+      ChangeNotifierProvider(create: (_) => LabelDashboardProvider()),
+      ChangeNotifierProvider(create: (_) => ServerLabelModelProvider()),
+      ChangeNotifierProvider(create: (_) => ThermalLabelPaperSizeProvider()),
+      ChangeNotifierProvider(create: (_) => ProfileProvider()),
+      ChangeNotifierProvider(create: (_) => DotDocumentProvider()),
+      ChangeNotifierProvider(create: (_) => DotImageProvider()),
+      ChangeNotifierProvider(create: (_) => ThermalDocumentProvider()),
+      ChangeNotifierProvider(create: (_) => ThermalImageProvider()),
+
+      // label print
+      ChangeNotifierProvider(create: (_) => DashboardProvider()),
+      ChangeNotifierProvider(create: (_) => CommonFunctionProvider()),
+      ChangeNotifierProvider(create: (_) => TextEditingProvider()),
+      ChangeNotifierProvider(create: (_) => BarcodeProvider()),
+      ChangeNotifierProvider(create: (_) => QrCodeProvider()),
+      ChangeNotifierProvider(create: (_) => TableProvider()),
+      ChangeNotifierProvider(create: (_) => ImageTakeProvider()),
+      ChangeNotifierProvider(create: (_) => ScanProvider()),
+      ChangeNotifierProvider(create: (_) => TimeDatePickerProvider()),
+      ChangeNotifierProvider(create: (_) => EmojiProvider()),
+      ChangeNotifierProvider(create: (_) => SerialNumberProvider()),
+      ChangeNotifierProvider(create: (_) => ShapeProvider()),
+      ChangeNotifierProvider(create: (_) => LineProvide()),
+      ChangeNotifierProvider(create: (_) => BackgroundImagesProvider()),
+      ChangeNotifierProvider(create: (_) => DataSaveProvider()),
+      ChangeNotifierProvider(create: (_) => VideoProvider()),
+      ChangeNotifierProvider(create: (_) => LocalBackgroundProvider()),
+      ChangeNotifierProvider(create: (_) => DotLabelPaperSizeProvider()),
+
+      //old
+      ChangeNotifierProvider(create: (_) => ProductProvider()),
+      ChangeNotifierProvider(create: (_) => CartProvider()),
+      ChangeNotifierProvider(create: (_) => UserProvider()),
+      ChangeNotifierProvider(create: (_) => ChatProvider()),
+    ],
+    child: MyApp(locale: languageCode),
+  ));
+}
+
+class MyApp extends StatelessWidget {
+  final String locale;
+  const MyApp({super.key, required this.locale});
+
+  @override
+  Widget build(BuildContext context) {
+    ScreenUtil.init(context);
+    return ScreenUtilInit(
+      designSize: const Size(390, 844),
+      minTextAdapt: true,
+      splitScreenMode: true,
+      builder: (BuildContext context, Widget? child) {
+        return Consumer<LanguageProvider>(
+          builder: (context, provider, child) {
+            return GlobalMediaQueryWrapper(
+              fixedScale: 0.95,
+              child: MaterialApp(
+                title: 'Grozziie',
+                debugShowCheckedModeBanner: false,
+                theme: DAppTheme.lightTheme,
+                navigatorKey: GlobalContext.navigatorKey,
+                onGenerateRoute: AppRouter.generateRoute,
+                initialRoute: RouteNames.splashScreen,
+                locale: provider.appLocale ?? Locale(locale),
+                localizationsDelegates: const [
+                  AppLocalizations.delegate,
+                  GlobalMaterialLocalizations.delegate,
+                  GlobalWidgetsLocalizations.delegate,
+                  GlobalCupertinoLocalizations.delegate
+                ],
+                supportedLocales: const [
+                  Locale('en'),
+                  Locale('zh'),
+                  Locale('fil'),
+                  Locale('id'),
+                  Locale('ms'),
+                  Locale('th'),
+                  Locale('vi'),
+                  Locale('ja')
+                ],
+              ),
+            );
+          },
+        );
+      },
+    );
+  }
+}
