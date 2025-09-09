@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BGTaskSchedulerPermittedIdentifiers</key>
+	<array>
+		<string>com.grozziie.printer</string>
+	</array>
+	<key>CADisableMinimumFrameDurationOnPhone</key>
+	<true/>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>$(DEVELOPMENT_LANGUAGE)</string>
+	<key>CFBundleDisplayName</key>
+	<string>grozziie</string>
+	<key>CFBundleDocumentTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleTypeName</key>
+			<string>PDF Document</string>
+			<key>LSHandlerRank</key>
+			<string>Alternate</string>
+			<key>LSItemContentTypes</key>
+			<array>
+				<string>com.adobe.pdf</string>
+			</array>
+		</dict>
+	</array>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleGetInfoString</key>
+	<string>Grozziie is  Ultimate Bluetooth Label Printing Companion  Effortlessly Print Any Labels and Documents on the Go!</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleLocalizations</key>
+	<array>
+		<string>en-US</string>
+		<string>fil-PH</string>
+		<string>id-ID</string>
+		<string>ms-MY</string>
+		<string>th-TH</string>
+		<string>vi-VN</string>
+	</array>
+	<key>CFBundleName</key>
+	<string>grozziieprinterfinal</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.2.1</string>
+	<key>CFBundleSignature</key>
+	<string>????</string>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleTypeRole</key>
+			<string>Editor</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>ShareMedia</string>
+			</array>
+		</dict>
+		<dict/>
+	</array>
+	<key>CFBundleVersion</key>
+	<string>1</string>
+	<key>CNCopyCurrentNetworkInfo</key>
+	<string>Gettt</string>
+	<key>LSRequiresIPhoneOS</key>
+	<true/>
+	<key>LSSupportsOpeningDocumentsInPlace</key>
+	<true/>
+	<key>NEHotspotConfigurationManager</key>
+	<string>NEHotspotConfigurationManager</string>
+	<key>NEHotspotHelper</key>
+	<array>
+		<string>com.example.myapp.wifiscanner</string>
+		<string></string>
+	</array>
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsArbitraryLoads</key>
+		<true/>
+	</dict>
+	<key>NSBluetoothAlwaysUsageDescription</key>
+	<string>To enable image, PDF, and label printing features in different states, our app requires Bluetooth access. This allows us to discover and connect to nearby devices, ensuring a seamless and efficient printing experience.</string>
+	<key>NSBluetoothPeripheralUsageDescription</key>
+	<string>Granting Bluetooth access enables our app to sync with all nearby Bluetooth devices. This permission is essential for printing labels, PDFs, and images on Bluetooth printers. Without this access, our app won't detect any Bluetooth devices, preventing printing functionality.</string>
+	<key>NSCalendarsUsageDescription</key>
+	<string>This  calender permission allows to take current date and time and can take any date and time. Mainly it is used in our label creating template also.</string>
+	<key>NSCameraUsageDescription</key>
+	<string>This  camera permission  allows you to take photo from your camera to show image in label printing template.</string>
+	<key>NSDocumentsUsageDescription</key>
+	<string>Your app needs access to the Documents folder to save files.</string>
+	<key>NSFileProviderPresenceUsageDescription</key>
+	<string>This  File permission allows make to take   File. File taking permission access it give you full access to take PDF, image from your internal storage. And  you can print your PDF and image from our apps and can show image in label creating template.</string>
+	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+	<string>This app requires access to your location to scan for Wi-Fi devices.</string>
+	<key>NSLocationAlwaysUsageDescription</key>
+	<string>This app requires access to your location to scan for Wi-Fi devices.</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>This  location permission allows you to view bluetooth device in  range of your location. Using  location access our apps can sync all bluetooth devices and get your current region to match your current language, currency with our products.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>This app requires access to the microphone to record audio.</string>
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>This permission allows you to save photo from our apps also want to download</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>To upload photos, please allow permission to access your photo library.</string>
+	<key>UIApplicationSupportsIndirectInputEvents</key>
+	<true/>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>audio</string>
+		<string>bluetooth-central</string>
+		<string>bluetooth-peripheral</string>
+	</array>
+	<key>UILaunchStoryboardName</key>
+	<string>LaunchScreen</string>
+	<key>UIMainStoryboardFile</key>
+	<string>Main</string>
+	<key>UIRequiredDeviceCapabilities</key>
+	<array>
+		<string>arm64</string>
+		<string>armv7</string>
+		<string>armv7s</string>
+	</array>
+	<key>UIRequiresFullScreen</key>
+	<true/>
+	<key>UIStatusBarStyle</key>
+	<string>It is used for status bar style.</string>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+	</array>
+	<key>UISupportsDocumentBrowser</key>
+	<true/>
+	<key>com.apple.developer.networking.HotspotHelper</key>
+	<array>
+		<string>com.apple.developer.networking.HotspotHelper</string>
+	</array>
+</dict>
+</plist>

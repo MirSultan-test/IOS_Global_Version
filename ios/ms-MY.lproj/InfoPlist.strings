@@ -1,0 +1,27 @@
+/*
+  InfoPlist.strings
+  Runner
+
+  Created by sang on 20/1/24.
+  
+*/
+
+"CFBundleGetInfoString" = "Grozziie ialah Rakan Pencetakan Label Bluetooth Terbaik dengan Mudah Mencetak Sebarang Label dan Dokumen semasa Dalam Perjalanan!";
+
+"NSLocationWhenInUseUsageDescription" = "Kebenaran lokasi ini membolehkan anda melihat peranti bluetooth dalam julat lokasi anda. Menggunakan akses lokasi apl kami boleh menyegerakkan semua peranti bluetooth dan menjadikan kawasan semasa anda sepadan dengan bahasa semasa anda, mata wang dengan produk kami.";
+
+"NSBluetoothPeripheralUsageDescription" = "Pemberian akses Bluetooth membolehkan apl kami menyegerak dengan semua peranti Bluetooth berdekatan. Kebenaran ini penting untuk mencetak label, PDF dan imej pada pencetak Bluetooth. Tanpa akses ini, apl kami tidak akan mengesan sebarang peranti Bluetooth, menghalang fungsi pencetakan.";
+
+"NSCalendarsUsageDescription" = "Kebenaran kalendar ini membenarkan untuk mengambil tarikh dan masa semasa dan boleh mengambil mana-mana tarikh dan masa. Terutamanya ia digunakan dalam templat mencipta label kami juga.";
+
+"NSCameraUsageDescription" = "Kebenaran kamera ini membolehkan anda mengambil foto dari kamera anda untuk menunjukkan imej dalam templat percetakan label.";
+
+"NSFileProviderPresenceUsageDescription" = "Kebenaran Fail ini membenarkan make untuk mengambil Fail. Akses kebenaran mengambil fail ia memberi anda akses penuh untuk mengambil PDF, imej daripada storan dalaman anda. Dan anda boleh mencetak PDF dan imej anda daripada apl kami dan boleh menunjukkan imej dalam templat mencipta label.";
+
+"NSPhotoLibraryAddUsageDescription" = "Kebenaran ini membolehkan anda menyimpan gambar dari aplikasi kami dan juga ingin memuat turun.";
+
+"NSPhotoLibraryUsageDescription" = "Izin Foto ini membolehkan anda mengambil foto dari galeri. Foto ini boleh digunakan sebagai gambar profil atau boleh dicetak menggunakan aplikasi kami atau ditunjukkan dalam templat pembuatan label.";
+"UIStatusBarStyle" = "Ini digunakan untuk gaya bar status.";
+
+
+"NSBluetoothAlwaysUsageDescription" = "Untuk mengaktifkan ciri-ciri mencetak imej, PDF, dan label dalam keadaan yang berbeza, aplikasi kami memerlukan akses Bluetooth. Ini membolehkan kami menemui dan menyambung kepada peranti berdekatan, memastikan pengalaman mencetak yang lancar dan cekap.";
