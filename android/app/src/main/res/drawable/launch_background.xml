@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+        <item android:drawable="@android:color/login_background_color" />
+
+    <item>
+        <bitmap
+            android:gravity="center"
+            android:src="@drawable/login_screen" />
+    </item>
+<!--&lt;!&ndash;    <item android:drawable="@android:color/login_background_color" />&ndash;&gt;-->
+
+<!--    &lt;!&ndash; 设置显示时间为0 &ndash;&gt;-->
+<!--    <item-->
+<!--        android:drawable="@drawable/launch_background"-->
+<!--        android:duration="0" />-->
+</layer-list>

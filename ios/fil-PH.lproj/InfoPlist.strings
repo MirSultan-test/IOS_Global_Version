@@ -1,0 +1,28 @@
+/*
+  InfoPlist.strings
+  Runner
+
+  Created by sang on 20/1/24.
+  
+*/
+
+"CFBundleGetInfoString" = "Ang Grozziie ay Ultimate Bluetooth Label Printing Companion na Walang Kahirapang Mag-print ng Anumang Label at Dokumento on the Go!";
+
+"NSLocationWhenInUseUsageDescription" = "Binibigyang-daan ka ng pahintulot sa lokasyong ito na tingnan ang bluetooth device sa hanay ng iyong lokasyon. Gamit ang access sa lokasyon, masi-sync ng aming mga app ang lahat ng bluetooth device at maitugma ang iyong kasalukuyang rehiyon sa iyong kasalukuyang wika, pera sa aming mga produkto.";
+
+"NSBluetoothPeripheralUsageDescription" = "Ang pagbibigay ng Bluetooth access ay nagbibigay-daan sa aming app na mag-sync sa lahat ng kalapit na Bluetooth device. Ang pahintulot na ito ay mahalaga para sa pag-print ng mga label, PDF, at mga larawan sa mga Bluetooth printer. Kung wala ang access na ito, hindi makakakita ang aming app ng anumang mga Bluetooth device, na pumipigil sa pagpapagana ng pag-print.";
+
+"NSCalendarsUsageDescription" = "Ang pahintulot sa kalendaryong ito ay nagbibigay-daan sa pagkuha ng kasalukuyang petsa at oras at maaaring tumagal ng anumang petsa at oras. Pangunahing ginagamit ito sa aming template sa paggawa ng label.";
+
+
+"NSCameraUsageDescription" = "Binibigyang-daan ka ng pahintulot ng camera na ito na kumuha ng larawan mula sa iyong camera upang ipakita ang larawan sa template ng pag-print ng label.";
+
+"NSFileProviderPresenceUsageDescription" = "Ang pahintulot ng File na ito ay nagpapahintulot sa make na kumuha ng File. Ang pag-access ng pahintulot sa pagkuha ng file ay nagbibigay ito sa iyo ng ganap na access upang kumuha ng PDF, larawan mula sa iyong panloob na storage. At maaari mong i-print ang iyong PDF at larawan mula sa aming mga app at maaaring magpakita ng larawan sa template ng paggawa ng label. ";
+
+"NSPhotoLibraryAddUsageDescription" = "Ang pahintulot na ito ay nagbibigay-daan sa iyo na mag-save ng larawan mula sa aming mga apps at nais ding i-download.";
+
+"NSPhotoLibraryUsageDescription" = "Ang pahintulot na ito sa Larawan ay nagbibigay-daan sa iyo na kumuha ng larawan mula sa gallery. Ang larawang ito ay maaaring gamitin bilang larawan ng profile o maipaprint gamit ang aming aplikasyon o maipakita sa paggawa ng label na template.";
+"UIStatusBarStyle" = "Ito ay ginagamit para sa estilo ng status bar.";
+
+
+"NSBluetoothAlwaysUsageDescription" = "Upang mapagana ang mga feature ng pag-iimbak, PDF, at label printing sa iba't ibang estado, kinakailangan ng aming app ang Bluetooth access. Ito ay nagbibigay daan sa amin na makakita at kumonekta sa mga kalapit na aparato, na nagtataguyod ng isang mabisang karanasan sa pag-iimpresyon.";
