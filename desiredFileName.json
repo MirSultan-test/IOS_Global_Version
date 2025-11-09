@@ -1,0 +1,26 @@
+{
+  "ja": [
+    "iP"
+  ],
+
+  "zh": [
+    "alignment",
+    "duplicate",
+    "paste",
+    "undo",
+    "redo",
+    "copied",
+    "copyMessage",
+    "rotatedMessage",
+    "fontRotated",
+    "deleteWidget",
+    "pasteTittle",
+    "pasteMessage",
+    "addRowWaring",
+    "deleteRowWaring",
+    "addColumnWaring",
+    "deleteColumnWaring",
+    "yourQRcodeDoesNotMatch",
+    "selectCell"
+  ]
+}

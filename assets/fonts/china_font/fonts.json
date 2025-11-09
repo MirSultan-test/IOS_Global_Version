@@ -1,0 +1,20 @@
+{
+  "fonts": [
+    { "name": "JosefinSans_Regular", "ext": "ttf" },
+    { "name": "Arimo_Regular", "ext": "ttf" },
+    { "name": "BebasNeue-Regular", "ext": "ttf" },
+    { "name": "Comfortaa-Regular", "ext": "ttf" },
+    { "name": "DMSans_18pt-Regular", "ext": "ttf" },
+    { "name": "Figtree-Regular", "ext": "ttf" },
+    { "name": "FjallaOne-Regular", "ext": "ttf" },
+    { "name": "Inter_18pt-Regular", "ext": "ttf" },
+    { "name": "Jost-Regular", "ext": "ttf" },
+    { "name": "Lato-Regular", "ext": "ttf" },
+    { "name": "Manrope-Regular", "ext": "ttf" },
+    { "name": "Montserrat-Regular", "ext": "ttf" },
+    { "name": "NotoSans-Regular", "ext": "ttf" },
+    { "name": "OpenSans-Regular", "ext": "ttf" }
+  ]
+}
+
+
