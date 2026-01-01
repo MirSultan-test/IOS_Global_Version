@@ -1,0 +1,1 @@
+enum PermissionDialogAction { retry, settings, cancel }

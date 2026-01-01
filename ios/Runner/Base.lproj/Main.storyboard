@@ -1,0 +1,341 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="32700.99.1234" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22685"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Flutter View Controller-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController id="BYZ-38-t0r" customClass="FlutterViewController" sceneMemberID="viewController">
+                    <layoutGuides>
+                        <viewControllerLayoutGuide type="top" id="y3c-jy-aDJ"/>
+                        <viewControllerLayoutGuide type="bottom" id="wfy-db-euE"/>
+                    </layoutGuides>
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <color key="backgroundColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-26" y="-76"/>
+        </scene>
+        <!--Pdf Print View Controller-->
+        <scene sceneID="qjV-Kq-uMU">
+            <objects>
+                <viewController storyboardIdentifier="pdf_print" id="Uxe-X4-ZOm" customClass="PdfPrintViewController" customModule="Runner" customModuleProvider="target" sceneMemberID="viewController">
+                    <layoutGuides>
+                        <viewControllerLayoutGuide type="top" id="b7h-gP-wKh"/>
+                        <viewControllerLayoutGuide type="bottom" id="xZp-Z3-dKh"/>
+                    </layoutGuides>
+                    <view key="view" contentMode="scaleToFill" id="eGv-6q-odH">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="0jC-MX-LyY" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="659" y="-76"/>
+        </scene>
+        <!--Printing Page Controller View Controller-->
+        <scene sceneID="s7x-84-g1p">
+            <objects>
+                <viewController storyboardIdentifier="print_main" id="Slc-eG-GK2" customClass="PrintingPageControllerViewController" customModule="Runner" customModuleProvider="target" sceneMemberID="viewController">
+                    <layoutGuides>
+                        <viewControllerLayoutGuide type="top" id="yFn-fU-Z3b"/>
+                        <viewControllerLayoutGuide type="bottom" id="1ZT-yd-ylr"/>
+                    </layoutGuides>
+                    <view key="view" contentMode="scaleToFill" id="Mt0-Zr-Nma">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="UdR-RG-9yU" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1364" y="-76"/>
+        </scene>
+        <!--Tableview For Esc Controller-->
+        <scene sceneID="CPa-uG-9km">
+            <objects>
+                <viewController storyboardIdentifier="esc_table" id="NeM-aq-WLr" customClass="TableviewForEscController" customModule="Runner" customModuleProvider="target" sceneMemberID="viewController">
+                    <layoutGuides>
+                        <viewControllerLayoutGuide type="top" id="7SZ-oz-29q"/>
+                        <viewControllerLayoutGuide type="bottom" id="tnE-ta-bqh"/>
+                    </layoutGuides>
+                    <view key="view" contentMode="scaleToFill" id="dac-Uk-qYY">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="YeJ-fe-vab" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2131" y="-87"/>
+        </scene>
+        <!--Print Controller-->
+        <scene sceneID="FCP-nG-6d7">
+            <objects>
+                <viewController storyboardIdentifier="print_controller" id="9Ap-n7-kAy" customClass="PrintController" customModule="Runner" customModuleProvider="target" sceneMemberID="viewController">
+                    <layoutGuides>
+                        <viewControllerLayoutGuide type="top" id="k3r-Le-tgo"/>
+                        <viewControllerLayoutGuide type="bottom" id="YTm-0E-JLS"/>
+                    </layoutGuides>
+                    <view key="view" contentMode="scaleToFill" id="0Zt-xO-agl">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="iis-FC-1Ga" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2895" y="-101"/>
+        </scene>
+        <!--Full View Controller-->
+        <scene sceneID="4ao-Ta-OzL">
+            <objects>
+                <viewController storyboardIdentifier="pdf_full" id="XEq-hu-kEG" customClass="PDFFullViewController" customModule="Runner" customModuleProvider="target" sceneMemberID="viewController">
+                    <layoutGuides>
+                        <viewControllerLayoutGuide type="top" id="D42-wv-abZ"/>
+                        <viewControllerLayoutGuide type="bottom" id="V2L-RF-MRB"/>
+                    </layoutGuides>
+                    <view key="view" contentMode="scaleToFill" id="c6B-zY-g7F">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="IHN-yG-vhz" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="3810" y="-101"/>
+        </scene>
+        <!--Buffer Complete Controller-->
+        <scene sceneID="ytc-MZ-vJN">
+            <objects>
+                <viewController storyboardIdentifier="pdf_full_22" id="lrJ-oT-kay" customClass="PDFBufferCompleteController" customModule="Runner" customModuleProvider="target" sceneMemberID="viewController">
+                    <layoutGuides>
+                        <viewControllerLayoutGuide type="top" id="47W-C7-cTp"/>
+                        <viewControllerLayoutGuide type="bottom" id="LxO-01-Eap"/>
+                    </layoutGuides>
+                    <view key="view" contentMode="scaleToFill" id="9et-ne-OtB">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="xx3-ki-13k" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="4665" y="-101"/>
+        </scene>
+        <!--Label With Full Controller-->
+        <scene sceneID="kp0-U9-jQX">
+            <objects>
+                <viewController storyboardIdentifier="lebel_withhhh" id="Y3C-WY-fpK" customClass="LabelWithFullController" customModule="Runner" customModuleProvider="target" sceneMemberID="viewController">
+                    <layoutGuides>
+                        <viewControllerLayoutGuide type="top" id="fSZ-rG-gYX"/>
+                        <viewControllerLayoutGuide type="bottom" id="d2Y-d1-boe"/>
+                    </layoutGuides>
+                    <view key="view" contentMode="scaleToFill" id="Ves-Gs-L8T">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="0os-JK-hdX" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="5492" y="-101"/>
+        </scene>
+        <!--Dot Printer List Controller-->
+        <scene sceneID="uUn-RP-ib0">
+            <objects>
+                <viewController storyboardIdentifier="dot_printerlist" id="rGz-xh-0tH" customClass="DotPrinterListController" customModule="Runner" customModuleProvider="target" sceneMemberID="viewController">
+                    <layoutGuides>
+                        <viewControllerLayoutGuide type="top" id="f4x-8R-aT4"/>
+                        <viewControllerLayoutGuide type="bottom" id="EP0-ui-pGX"/>
+                    </layoutGuides>
+                    <view key="view" contentMode="scaleToFill" id="1qq-dw-NFa">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="hVW-To-1po" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-477" y="-753"/>
+        </scene>
+        <!--Dot PrinterPDF View Controller-->
+        <scene sceneID="uiL-Xb-bb8">
+            <objects>
+                <viewController storyboardIdentifier="dot_pdf" id="Onn-ne-YwR" customClass="DotPrinterPDFViewController" customModule="Runner" customModuleProvider="target" sceneMemberID="viewController">
+                    <layoutGuides>
+                        <viewControllerLayoutGuide type="top" id="Vhp-Z3-Ggk"/>
+                        <viewControllerLayoutGuide type="bottom" id="g1H-KE-gq2"/>
+                    </layoutGuides>
+                    <view key="view" contentMode="scaleToFill" id="dbd-gO-hzP">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="d9y-a9-aXW" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="317" y="-754"/>
+        </scene>
+        <!--Settings Bluetooth List Controller-->
+        <scene sceneID="AyB-US-dT8">
+            <objects>
+                <viewController id="4as-t7-X6j" customClass="SettingsBluetoothListController" customModule="Runner" customModuleProvider="target" sceneMemberID="viewController">
+                    <layoutGuides>
+                        <viewControllerLayoutGuide type="top" id="5PW-qd-gGi"/>
+                        <viewControllerLayoutGuide type="bottom" id="HvK-lq-1Mo"/>
+                    </layoutGuides>
+                    <view key="view" contentMode="scaleToFill" id="j0m-rG-WLu">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="fSX-Mr-Ft0" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1073" y="-754"/>
+        </scene>
+        <!--Settings Page Controller-->
+        <scene sceneID="nHn-wQ-eYK">
+            <objects>
+                <viewController storyboardIdentifier="settings_page" id="pWg-6a-K6y" customClass="SettingsPageController" customModule="Runner" customModuleProvider="target" sceneMemberID="viewController">
+                    <layoutGuides>
+                        <viewControllerLayoutGuide type="top" id="c9B-89-hmx"/>
+                        <viewControllerLayoutGuide type="bottom" id="tF1-wT-H4Q"/>
+                    </layoutGuides>
+                    <view key="view" contentMode="scaleToFill" id="FLB-rN-0u6">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="mbH-Mu-634" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1801" y="-754"/>
+        </scene>
+        <!--Settings Bluetooth List Controller-->
+        <scene sceneID="fva-PP-cDP">
+            <objects>
+                <viewController storyboardIdentifier="setting_search_bluetoothList" id="YKm-0B-hrD" customClass="SettingsBluetoothListController" customModule="Runner" customModuleProvider="target" sceneMemberID="viewController">
+                    <layoutGuides>
+                        <viewControllerLayoutGuide type="top" id="BZg-av-2R1"/>
+                        <viewControllerLayoutGuide type="bottom" id="wPU-rZ-9s9"/>
+                    </layoutGuides>
+                    <view key="view" contentMode="scaleToFill" id="xTb-6N-eq5">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="6gX-bg-FdQ" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2521" y="-754"/>
+        </scene>
+        <!--Dot Device List Controller-->
+        <scene sceneID="4PT-xQ-KMP">
+            <objects>
+                <viewController storyboardIdentifier="dot_device222" id="Kh1-qS-1UG" customClass="DotDeviceListController" customModule="Runner" customModuleProvider="target" sceneMemberID="viewController">
+                    <layoutGuides>
+                        <viewControllerLayoutGuide type="top" id="DX3-Ej-QcJ"/>
+                        <viewControllerLayoutGuide type="bottom" id="PU3-wO-r8t"/>
+                    </layoutGuides>
+                    <view key="view" contentMode="scaleToFill" id="8oW-FN-dA6">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Ode-I1-2c6" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="3245" y="-764"/>
+        </scene>
+        <!--Bluetooth Settings Page Controller-->
+        <scene sceneID="318-1c-iTe">
+            <objects>
+                <viewController storyboardIdentifier="blesettings" id="wck-NE-VMj" customClass="BluetoothSettingsPageController" customModule="Runner" customModuleProvider="target" sceneMemberID="viewController">
+                    <layoutGuides>
+                        <viewControllerLayoutGuide type="top" id="Xii-jm-70V"/>
+                        <viewControllerLayoutGuide type="bottom" id="6W8-Tn-zeI"/>
+                    </layoutGuides>
+                    <view key="view" contentMode="scaleToFill" id="GUC-2h-YEQ">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="F1X-0B-B2t" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="4027" y="-764"/>
+        </scene>
+        <!--Dot View Controller-->
+        <scene sceneID="yCD-Zf-lib">
+            <objects>
+                <viewController storyboardIdentifier="dottttt" id="1Xp-sk-OOk" customClass="DotViewController" customModule="Runner" customModuleProvider="target" sceneMemberID="viewController">
+                    <layoutGuides>
+                        <viewControllerLayoutGuide type="top" id="KMw-3m-HCq"/>
+                        <viewControllerLayoutGuide type="bottom" id="FD0-Xt-D1r"/>
+                    </layoutGuides>
+                    <view key="view" contentMode="scaleToFill" id="JHH-Cg-YTw">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="iAr-0q-Gw4" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="4892" y="-764"/>
+        </scene>
+        <!--Dot Printer Fully View Controller-->
+        <scene sceneID="8kf-Vj-v1b">
+            <objects>
+                <viewController storyboardIdentifier="FULLY" id="rHG-Lr-LBg" customClass="DotPrinterFullyViewController" customModule="Runner" customModuleProvider="target" sceneMemberID="viewController">
+                    <layoutGuides>
+                        <viewControllerLayoutGuide type="top" id="blQ-Zx-Ss1"/>
+                        <viewControllerLayoutGuide type="bottom" id="Gtc-4m-hW6"/>
+                    </layoutGuides>
+                    <view key="view" contentMode="scaleToFill" id="kYa-fa-hGc">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="aid-zd-D71" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="5679" y="-764"/>
+        </scene>
+        <!--Save Locally View Controller-->
+        <scene sceneID="gpM-PD-YSL">
+            <objects>
+                <viewController storyboardIdentifier="save" id="aJG-bN-Dc1" customClass="SaveLocallyViewController" customModule="Runner" customModuleProvider="target" sceneMemberID="viewController">
+                    <layoutGuides>
+                        <viewControllerLayoutGuide type="top" id="5pF-kA-pCX"/>
+                        <viewControllerLayoutGuide type="bottom" id="qyx-1S-12e"/>
+                    </layoutGuides>
+                    <view key="view" contentMode="scaleToFill" id="EQd-kq-IeP">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Rwo-3O-pgX" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1659" y="-1431"/>
+        </scene>
+    </scenes>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>
